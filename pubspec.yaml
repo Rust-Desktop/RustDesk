@@ -1,0 +1,5 @@
+name: rustdesk_netcheck
+description: Dart endpoint checker and codec planner for RustDesk 1.5.5 self-hosted nodes
+version: 1.5.5+2
+environment:
+  sdk: ">=3.3.0 <4.0.0"
